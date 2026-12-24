@@ -197,8 +197,27 @@
     <h2>User Study</h2>
     <img class="summary-img" src="static/userstudy_4metrics.png" style="width:100%" alt="User preference across four perceptual metrics">
     <p style="text-align: center; font-size: 14px; color: #666; margin-top: 8px;">
-        Human evaluation across 16 users covering Background Consistency, FG-BG Fusion, Illumination Harmony, and Character Consistency. PAI-Actor receives the highest vote share over open-source and commercial baselines in both single- and multi-character settings.
+        Human evaluation across 16 users covering Background Consistency, FG-BG Fusion, Illumination Harmony, and Character Consistency. Each user rated 40 video groups: 10 for single-character animation, 10 for multi-character animation, 12 for single-character replacement, and 8 for multi-character replacement. PAI-Actor receives the highest vote share over open-source and commercial baselines in both single- and multi-character settings.
     </p>
+
+    <div style="max-width:760px; margin:28px auto 0; padding:14px 20px; border-left:3px solid #999; background:#f7f7f7; font-size:14px; color:#444; text-align:left;">
+        <p style="margin:0 0 8px;"><strong>Update (December 2026).</strong> Three corrections to the user study:</p>
+        <ul style="margin:0 0 10px; padding-left:20px;">
+            <li><strong>Groups per task.</strong> The actual numbers are listed above. For the 16 users, this gives 160 votes per criterion for each animation task, 192 for single-character replacement, and 128 for multi-character replacement. One user answered 3 single-character replacement groups with an earlier version of the questions. These are not counted, which leaves 189.</li>
+            <li><strong>Questions.</strong> The four questions listed in Appendix A are from an earlier version. The final questions match the four criteria in the chart.</li>
+            <li><strong>Correlation with LLM scores.</strong> Table 6 was computed on questionnaires that involved an earlier version of the questions. The values for the 16 users in the chart are listed below. Not all of these values reach p &lt; 0.01.</li>
+        </ul>
+        <table class="quant-table" style="margin:0 auto; width:auto; min-width:360px;">
+            <thead><tr><th class="method">Spearman &rho;</th><th>Single</th><th>Multi</th></tr></thead>
+            <tbody>
+                <tr><td class="method">BG Cons.</td><td>0.451</td><td>0.611</td></tr>
+                <tr><td class="method">FG-BG Fusion</td><td>0.788</td><td>0.871</td></tr>
+                <tr><td class="method">Illum. Harmony</td><td>0.650</td><td>0.811</td></tr>
+                <tr><td class="method">Char. Cons.</td><td>0.326</td><td>0.604</td></tr>
+                <tr><td class="method"><strong>Average</strong></td><td><strong>0.554</strong></td><td><strong>0.724</strong></td></tr>
+            </tbody>
+        </table>
+    </div>
 </div>
 
 <div class="content">
